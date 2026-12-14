@@ -97,6 +97,44 @@ window.SW_API=function(path,data){
 };
 </script>
 <style>
+/* Contact form card, styled like the consultation modal */
+#form{padding:30px 30px 24px;gap:14px;border-radius:28px}
+#form::before{content:"";position:absolute;width:260px;height:260px;right:-120px;top:-130px;border-radius:50%;background:radial-gradient(circle,var(--tint) 0%,transparent 70%);pointer-events:none}
+.fhd{display:flex;gap:14px;align-items:center;margin-bottom:4px;position:relative}
+.fic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--tint);box-shadow:inset 0 0 0 1px rgba(63,180,79,.18)}
+.fic svg,.chips svg,.fnote svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fic svg{width:22px;height:22px;color:var(--gd)}
+.fhd h4{font:700 1.3rem var(--h);letter-spacing:-.03em;line-height:1.2}
+.fhd p{color:var(--mute);font-size:.88rem;line-height:1.5;margin-top:3px}
+#form .mf{margin:0}
+#form input,#form textarea{padding:12px 14px;border-radius:12px;font-size:.94rem}
+#form textarea{min-height:104px}
+.chips{border:0;margin:0;padding:0;min-width:0}
+.chips legend{font-size:.78rem;font-weight:600;color:var(--mute);margin:0 0 8px 2px;padding:0}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.chips legend{grid-column:1/-1;float:left;width:100%}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.chips label{display:flex}.chips span{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:12px 8px;border-radius:14px;line-height:1.25;border:1px solid var(--line);background:var(--soft);font-size:.88rem;font-weight:600;color:var(--ink);transition:background .25s,border-color .25s,color .25s,box-shadow .25s,transform .25s var(--ease)}
+.chips span svg{width:20px;height:20px;color:var(--gd);transition:color .25s}
+.chips label:hover span{border-color:var(--g);transform:translateY(-2px)}
+.chips input:checked+span{background:var(--g);border-color:var(--g);color:#fff;box-shadow:0 12px 24px -12px rgba(63,180,79,.95)}
+.chips input:checked+span svg{animation:mpop .45s var(--ease)}
+.chips input:checked+span svg{color:#fff}
+.chips input:focus-visible+span{outline:2px solid var(--g);outline-offset:3px}
+#form>.btn{margin-top:4px}
+.fnote{font-size:.78rem;line-height:1.5;color:var(--mute);text-align:center}
+.fnote svg{width:14px;height:14px;vertical-align:-2px;margin-right:5px;color:var(--gd)}
+.fnote a{margin-left:4px;white-space:nowrap}
+.fnote a{color:var(--gd);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+#msg:empty{display:none}
+#msg{text-align:center}
+/* fields ripple in when the contact section is revealed (backwards fill, so the "sent" state still applies) */
+.cb.in #form>.fa{animation:mfi .6s var(--ease) backwards}
+.cb.in #form>.fa:nth-child(1){animation-delay:.25s}.cb.in #form>.fa:nth-child(2){animation-delay:.32s}
+.cb.in #form>.fa:nth-child(3){animation-delay:.39s}.cb.in #form>.fa:nth-child(4){animation-delay:.46s}
+.cb.in #form>.fa:nth-child(5){animation-delay:.53s}.cb.in #form>.fa:nth-child(7){animation-delay:.6s}
+@media (max-width:560px){#form{padding:24px 20px 20px}.chips span{padding:11px 6px;font-size:.8rem}}
 /* Contact form: animated "thanks" state, matching the consultation modal */
 #form{position:relative;overflow:hidden}
 #form>:not(.cdone){transition:opacity .4s var(--ease),transform .6s var(--ease)}
@@ -274,11 +312,21 @@ window.SW_API=function(path,data){
       <div class="loc"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Head office</b><span>No 100/1, Elvitigala Mawatha, Colombo 08.<br>Remote engagements supported across regions.</span></div></div>
       <div class="loc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Email &amp; phone</b><span>billing@sherwoodtechnologies.lk<br>+94 77 739 3437</span></div></div></div>
     <form id="form" novalidate>
-      <input id="n" placeholder="Your name" autocomplete="name"><input id="e" type="email" placeholder="Work email" autocomplete="email">
-      <select id="t"><option>Book a demo</option><option>Project inquiry</option><option>Consultation</option></select>
-      <textarea id="m" rows="4" placeholder="Tell us about your project"></textarea>
+      <div class="fhd fa"><i class="fic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></svg></i>
+        <div><h4>Send us a message</h4><p>Tell us what you need and we&rsquo;ll route it to the right team.</p></div></div>
+      <div class="mf two fa">
+        <label class="fl"><span>Your name *</span><input id="n" autocomplete="name" placeholder="e.g. Nimal Perera"></label>
+        <label class="fl"><span>Work email *</span><input id="e" type="email" autocomplete="email" placeholder="you@company.com"></label>
+      </div>
+      <fieldset class="chips fa"><legend>What do you need?</legend>
+        <label><input type="radio" name="type" value="Book a demo" checked><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10.5 8.2v3.6l3-1.8z"/></svg>Book a demo</span></label>
+        <label><input type="radio" name="type" value="Project inquiry"><span><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>Project inquiry</span></label>
+        <label><input type="radio" name="type" value="Consultation"><span><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>Consultation</span></label>
+      </fieldset>
+      <label class="fl fa"><span>Message</span><textarea id="m" rows="4" placeholder="Your project, goals or timeline. A few lines is plenty."></textarea></label>
       <input class="hp" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn p" type="submit">Get in touch →</button><div id="msg" role="status"></div>
+      <button class="btn p fa" type="submit">Get in touch →</button><div id="msg" role="status"></div>
+      <p class="fnote fa"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>We only use your details to reply to you. <a href="/privacy.html">Privacy policy</a></p>
       <div class="cdone" id="cdone" aria-hidden="true">
         <i class="mok"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>
         <h4>Thanks, <span id="cname">there</span>!</h4>
@@ -674,11 +722,11 @@ window.SW_API=function(path,data){
     if(!$('#n').value.trim()||!/^\S+@\S+\.\S+$/.test($('#e').value)){m.style.color='#c0392b';m.textContent='Please enter your name and a valid email.';return}
     var btn=$('#form button[type=submit]');if(btn.getAttribute('aria-busy')==='true')return;
     btn.setAttribute('aria-busy','true');m.style.color='';m.textContent='Sending…';
-    SW_API('/api/contact',{name:$('#n').value.trim(),email:$('#e').value.trim(),inquiryType:$('#t').value,message:$('#m').value.trim(),website:$('#hp').value})
+    SW_API('/api/contact',{name:$('#n').value.trim(),email:$('#e').value.trim(),inquiryType:$('#form input[name=type]:checked').value,message:$('#m').value.trim(),website:$('#hp').value})
     .then(function(){
       var fm=$('#form'),cd=$('#cdone');
       $('#cname').textContent=$('#n').value.trim().split(' ')[0];
-      $('#ctype').textContent=$('#t').value.toLowerCase()+' request';
+      $('#ctype').textContent=$('#form input[name=type]:checked').value.toLowerCase()+' request';
       $('#cmail').textContent=$('#e').value.trim();
       m.textContent='';fm.style.minHeight=fm.offsetHeight+'px';
       fm.classList.add('sent');cd.setAttribute('aria-hidden','false');
