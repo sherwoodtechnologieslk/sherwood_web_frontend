@@ -1,46 +1,20 @@
 {
   "name": "web",
   "version": "1.0.0",
-  "description": "",
-  "main": "dist/bundle.js",
+  "description": "Sherwood Technologies website (static site in site/, built into dist/).",
+  "main": "scripts/build.js",
   "scripts": {
-    "dev": "node check-backend.js && webpack serve --config webpack.config.cjs",
-    "build": "webpack --config webpack.config.cjs",
+    "dev": "node scripts/dev.js",
+    "build": "node scripts/build.js",
     "lint": "echo \"No linter configured\" && exit 0",
-    "test": "echo \"Error: no test specified\" && exit 1",
     "backend": "node server/index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@radix-ui/react-dialog": "^1.1.15",
-    "class-variance-authority": "^0.7.1",
     "cors": "^2.8.5",
     "express": "^4.21.2",
-    "mysql2": "^3.11.5",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "react-router-dom": "^7.14.1",
-    "three": "^0.183.2"
-  },
-  "devDependencies": {
-    "@alloc/quick-lru": "^5.2.0",
-    "@tailwindcss/postcss": "^4.2.1",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@types/three": "^0.183.1",
-    "autoprefixer": "^10.4.27",
-    "css-loader": "^7.1.4",
-    "html-webpack-plugin": "^5.6.6",
-    "postcss": "^8.5.8",
-    "postcss-loader": "^8.2.1",
-    "style-loader": "^4.0.0",
-    "tailwindcss": "^3.4.13",
-    "ts-loader": "^9.5.4",
-    "typescript": "^5.9.3",
-    "webpack": "^5.105.4",
-    "webpack-cli": "^6.0.1",
-    "webpack-dev-server": "^5.2.3"
+    "mysql2": "^3.11.5"
   }
 }
