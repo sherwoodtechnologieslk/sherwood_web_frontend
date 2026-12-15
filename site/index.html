@@ -116,7 +116,7 @@ window.SW_API=function(path,data){
 </script>
 <style>
 /* ===== Agentic AI for SOC feature section ===== */
-.sx{position:relative;overflow:hidden;isolation:isolate;min-height:min(76vh,760px);display:flex;align-items:center;padding:clamp(70px,9vw,110px) 0;
+.sx{position:relative;overflow:hidden;isolation:isolate;min-height:min(72vh,660px);display:flex;align-items:center;padding:clamp(44px,5vw,64px) 0;
   background:linear-gradient(100deg,#fff 0%,#F4FBF2 26%,#DDF4D8 44%,#2E8F45 66%,#0E4A22 82%,#0A3519 100%)}
 .sx::before{content:"";position:absolute;inset:0;z-index:-1;background:
   radial-gradient(40% 55% at 70% 50%,rgba(77,255,110,.28),transparent 70%),
@@ -126,16 +126,18 @@ window.SW_API=function(path,data){
 .sx-c2{right:-14%;bottom:-60%;width:46%;aspect-ratio:1;background:radial-gradient(closest-side,rgba(125,255,142,.35),rgba(63,180,79,.12) 70%,transparent)}
 .sx-d1,.sx-d2{position:absolute;z-index:-1;width:150px;height:70px;background:radial-gradient(rgba(46,154,60,.4) 1.3px,transparent 1.6px) 0 0/14px 14px;pointer-events:none}
 .sx-d1{left:3%;top:9%}.sx-d2{left:3%;bottom:9%}
-.sxg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);gap:clamp(24px,4vw,60px);align-items:center}
-.sxt h2{font:800 clamp(2.6rem,5.4vw,4.6rem)/1.02 var(--h);letter-spacing:-.04em;color:var(--gdeep);margin-top:16px}
+.sxg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sxt .tag{margin-bottom:0}
+.sxp{max-width:760px;justify-self:end;width:100%}
+.sxt h2{font:800 clamp(2.2rem,3.9vw,3.4rem)/1.04 var(--h);letter-spacing:-.04em;color:var(--gdeep);margin-top:12px}
 .sxs{color:var(--g);background:linear-gradient(90deg,#2E9A3C,#3FB44F 60%,#6DD35C);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.sxu{display:block;width:150px;height:5px;border-radius:5px;margin:22px 0 4px;background:linear-gradient(90deg,var(--g),rgba(63,180,79,0))}
-.sxt p{margin-top:18px;color:var(--mute);font-size:1.02rem;line-height:1.65;max-width:44ch}
-.sxl{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px}
-.sxl li{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:.95rem}
+.sxu{display:block;width:150px;height:5px;border-radius:5px;margin:16px 0 0;background:linear-gradient(90deg,var(--g),rgba(63,180,79,0))}
+.sxt p{margin-top:14px;color:var(--mute);font-size:.96rem;line-height:1.6;max-width:46ch}
+.sxl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px}
+.sxl li{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:.9rem}
 .sxl li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.3l2.6 2.5L13 6.4' fill='none' stroke='%232E9A3C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
-.sxb{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.sxb .btn{margin:0}
+.sxb{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.sxb .btn{margin:0;padding:12px 22px}
 /* glass panel with clipped corners, like a HUD screen */
 .sxp{position:relative;aspect-ratio:800/440;
   clip-path:polygon(0 0,calc(100% - 70px) 0,100% 70px,100% 100%,60px 100%,0 calc(100% - 60px));
