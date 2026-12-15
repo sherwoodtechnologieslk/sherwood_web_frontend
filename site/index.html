@@ -142,6 +142,63 @@ window.SW_API=function(path,data){
 @media(max-width:980px){.wt{--a:1}.wdp{min-height:0}.pd{position:static;display:none;opacity:1;visibility:visible}.pd.cur{display:flex}.pd .ph{flex:none;height:130px}.pd .tx{padding:22px 22px 26px}}
 @media(max-width:560px){.wt.nx>div{flex-direction:column;gap:2px}.wt.nx{align-items:center}.wt .sc{display:none}.wt{grid-template-columns:28px minmax(0,1fr) 18px}.wt b{white-space:normal}.pd .ph{padding:0 20px 18px}.pd .pk{display:none}}
 @media(prefers-reduced-motion:reduce){.wind,.pprog i,.pd .tx>*,.pd .pic,.pd .pn,.pd .r1,.pd .r2{transition:none!important}}
+/* ===== Header "Our projects" mega menu ===== */
+.dm{width:min(880px,94vw)}
+.pmx{display:grid;grid-template-columns:220px 1fr;gap:6px;padding:8px;background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 70px -24px rgba(11,23,18,.35)}
+.pmf{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:22px 20px 18px;border-radius:16px;color:#fff;background:linear-gradient(150deg,var(--g) 0%,var(--gd) 100%)}
+.pmf::before{content:"";position:absolute;width:220px;height:220px;right:-90px;bottom:-110px;border-radius:50%;background:radial-gradient(circle,var(--lime) 0%,transparent 68%);opacity:.35}
+.pmf>*{position:relative}
+.pmt{font:700 .7rem var(--h);letter-spacing:.14em;text-transform:uppercase;color:#d8f5c4}
+.pmf b{font:700 1.18rem/1.25 var(--h);letter-spacing:-.02em;margin-top:12px}
+.pmf p{font-size:.82rem;line-height:1.55;color:#e4f6ea;margin-top:8px}
+.links .dm a.pma{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:#fff;color:var(--gd);font-size:.82rem;font-weight:700;border:0;transition:transform .3s var(--ease),box-shadow .3s}
+.links .dm a.pma:hover,.links .dm a.pma:focus-visible{transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(0,0,0,.35);background:#fff;color:var(--gd);outline:0}
+.pmar{width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease),opacity .3s}
+.pma:hover .pmar{transform:translateX(3px)}
+.pmc{display:grid;grid-template-columns:1fr 1fr;gap:4px 6px;padding:6px 4px 4px}
+.pmg{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pmg h5{font:700 .68rem var(--h);letter-spacing:.13em;text-transform:uppercase;color:var(--mute);padding:10px 12px 6px}
+.pmg h5:not(:first-child){margin-top:6px;border-top:1px solid var(--line);padding-top:14px}
+.links .dm a.pmi{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:12px;border:0;background:none;color:var(--ink);font-size:13.5px;line-height:1.25;transform:none;transition:background .25s}
+.links .dm a.pmi:hover,.links .dm a.pmi:focus-visible{background:var(--soft);transform:none;outline:0}
+.pmi i{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font:700 .7rem var(--h);font-style:normal;color:var(--gd);background:var(--tint);transition:background .25s,color .25s}
+.pmi:hover i,.pmi:focus-visible i{background:var(--g);color:#fff}
+.pmi span{flex:1;min-width:0;display:flex;flex-direction:column}
+.pmi b{font-weight:600}
+.pmi small{font-size:.74rem;color:var(--mute);font-weight:500;margin-top:2px}
+.pmi .pmar{color:var(--gd);opacity:0;transform:translateX(-6px)}
+.pmi:hover .pmar,.pmi:focus-visible .pmar{opacity:1;transform:none}
+/* menu rows ease in when the menu opens */
+.has:hover .pmi,.has:focus-within .pmi,.has.open .pmi{animation:pmin .45s var(--ease) backwards}
+.pmg:nth-child(2) .pmi{animation-delay:.05s}
+@keyframes pmin{from{opacity:0;transform:translate3d(0,6px,0)}to{opacity:1;transform:none}}
+@media(max-width:980px){
+  .dm{width:100%}
+  .pmx{grid-template-columns:1fr;padding:2px 0 6px;border:0;box-shadow:none;background:none}
+  .pmf{display:none}
+  .pmc{grid-template-columns:1fr;padding:0}
+  .pmg h5{padding:8px 10px 4px}
+  .pmg h5:not(:first-child){margin-top:2px;padding-top:10px}
+  .links .dm a.pmi{padding:8px 10px}
+  .pmi .pmar{display:none}
+}
+/* ===== Project transition: a soft panel grows from the clicked row, the page moves underneath, then it lifts away ===== */
+.ptx{position:fixed;inset:0;z-index:120;display:grid;place-items:center;pointer-events:none;visibility:hidden;
+  background:radial-gradient(900px 520px at 50% 45%,color-mix(in srgb,var(--tc,#3FB44F) 16%,#fff) 0%,#fff 70%);
+  clip-path:circle(0 at var(--x,50%) var(--y,0));transition:clip-path .7s var(--ease),opacity .55s var(--ease),visibility 0s .7s}
+.ptx.on{visibility:visible;pointer-events:auto;clip-path:circle(150vmax at var(--x,50%) var(--y,0));transition:clip-path .7s var(--ease),opacity .55s var(--ease),visibility 0s}
+.ptx.out{opacity:0}
+.ptxi{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 24px;transition:transform .6s var(--ease),opacity .45s var(--ease)}
+.ptx.out .ptxi{transform:translate3d(0,-24px,0);opacity:0}
+.ptk{font:700 .78rem var(--h);letter-spacing:.16em;text-transform:uppercase;color:var(--tc,#3FB44F)}
+.ptxi b{font:700 clamp(1.8rem,4.4vw,3.2rem)/1.1 var(--h);letter-spacing:-.03em;color:var(--ink);margin-top:12px;max-width:16ch}
+.ptxi small{font-size:.95rem;color:var(--mute);margin-top:12px}
+.ptl{display:block;width:140px;height:3px;border-radius:3px;background:color-mix(in srgb,var(--tc,#3FB44F) 18%,#fff);margin-top:26px;overflow:hidden}
+.ptl i{display:block;height:100%;width:100%;border-radius:inherit;background:var(--tc,#3FB44F);transform:scaleX(0);transform-origin:left}
+.ptx.on .ptk,.ptx.on .ptxi b,.ptx.on .ptxi small{animation:crise .6s var(--ease) backwards}
+.ptx.on .ptk{animation-delay:.18s}.ptx.on .ptxi b{animation-delay:.26s}.ptx.on .ptxi small{animation-delay:.34s}
+.ptx.on .ptl i{animation:ptbar .85s .3s var(--ease) forwards}
+@keyframes ptbar{to{transform:scaleX(1)}}
 /* Contact form card, styled like the consultation modal */
 #form{padding:30px 30px 24px;gap:14px;border-radius:28px}
 #form::before{content:"";position:absolute;width:260px;height:260px;right:-120px;top:-130px;border-radius:50%;background:radial-gradient(circle,var(--tint) 0%,transparent 70%);pointer-events:none}
@@ -211,7 +268,7 @@ window.SW_API=function(path,data){
 <header class="nav" id="nav">
   <div class="in">
     <a href="#home" class="logo" aria-label="Sherwood Technologies home"><img src="/Code_Generated_Image.jpeg" alt="Sherwood Technologies" width="1895" height="512"></a>
-    <nav class="links" id="links" aria-label="Pages"><span class="ind"></span><a href="#home">Home</a><span class="has"><a href="#services">Services<svg class="cv" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 3.6 3 3 3-3"/></svg></a><button type="button" class="chv" aria-label="Show our projects" aria-expanded="false">Projects</button><div class="dm"><div class="gr"><div class="hh">Our projects</div><a href="#why" data-p="0"><i>01</i><span>Wealth management portal</span></a><a href="#why" data-p="1"><i>02</i><span>Treasury management system</span></a><a href="#why" data-p="2"><i>03</i><span>Equity management platform</span></a><a href="#why" data-p="3"><i>04</i><span>Financial reporting engine</span></a><a href="#why" data-p="4"><i>05</i><span>Plot-sales CRM</span></a><a href="#why" data-p="5"><i>06</i><span>Auction &amp; classifieds marketplace</span></a><a href="#why" data-p="6"><i>07</i><span>Service-provider marketplace</span></a><a href="#why" data-p="7"><i>08</i><span>Factory monitoring dashboard</span></a><a href="#why" data-p="8"><i>09</i><span>Market research data platform</span></a></div></div></span><a href="#process">Process</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+    <nav class="links" id="links" aria-label="Pages"><span class="ind"></span><a href="#home">Home</a><span class="has"><a href="#services">Services<svg class="cv" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 3.6 3 3 3-3"/></svg></a><button type="button" class="chv" aria-label="Show our projects" aria-expanded="false">Projects</button><div class="dm"><div class="pmx"><div class="pmf"><span class="pmt">Our projects</span><b>10+ platforms delivered as one team</b><p>Finance, real estate, commerce and industry, built and supported by the same in-house team.</p><a href="#why" class="pma" data-p="all">View all projects<svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pmc"><div class="pmg"><h5>Finance</h5><a href="#why" class="pmi" data-p="0"><i>01</i><span><b>Wealth management portal</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="1"><i>02</i><span><b>Treasury management system</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="2"><i>03</i><span><b>Equity management platform</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="3"><i>04</i><span><b>Financial reporting engine</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pmg"><h5>Real estate &amp; commerce</h5><a href="#why" class="pmi" data-p="4"><i>05</i><span><b>Plot-sales CRM</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="5"><i>06</i><span><b>Auction &amp; classifieds marketplace</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="6"><i>07</i><span><b>Service-provider marketplace</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><h5>Industry &amp; data</h5><a href="#why" class="pmi" data-p="7"><i>08</i><span><b>Factory monitoring dashboard</b><small>Real-time web</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="8"><i>09</i><span><b>Market research data platform</b><small>AI-powered web</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div></div></span><a href="#process">Process</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
     <a href="#contact" class="btn p s" data-consult>Book Consultation</a>
     <button class="bur" id="bur" aria-label="Open menu">☰</button>
   </div>
@@ -406,6 +463,9 @@ window.SW_API=function(path,data){
     <div class="ftz"><span>&copy; <span id="yr"></span> Sherwood Technologies. All rights reserved.</span><a href="/privacy.html">Privacy</a></div>
   </div>
 </footer>
+<div class="ptx" id="ptx" aria-hidden="true"><div class="ptxi">
+  <span class="ptk" id="ptk">Project</span><b id="ptn"></b><small id="ptc"></small><i class="ptl"><i></i></i>
+</div></div>
 <div class="mo" id="mo" role="dialog" aria-modal="true" aria-labelledby="mot" aria-hidden="true">
   <div class="mob" data-close></div>
   <div class="moc">
@@ -581,6 +641,33 @@ window.SW_API=function(path,data){
       t.classList.toggle('ping',false);void t.offsetWidth;t.classList.toggle('ping',true);
     });
     dest=i;hov=-1;sel();
+  }
+  // Header menu -> project list: cover the screen, move underneath, reveal the project already open.
+  var ptx=$('#ptx'),ptBusy=false;
+  function projJump(i){
+    var t=wps[i];
+    $$('#why .rv').forEach(function(e){e.classList.add('in')});
+    function y(){if(i<0)return nbS.getBoundingClientRect().top+scrollY-90;return pinWhy()?whyTarget():t.getBoundingClientRect().top+scrollY-innerHeight/2+t.offsetHeight/2}
+    for(var k=0;k<2;k++){scrollTo({top:cl(Math.round(y()),0,sMax()),behavior:'instant'});sC=sT=scrollY;snap()}  // second pass settles any layout the first jump changed
+    hov=-1;dest=-1;foc=i;if(i>=0)applyHV(true);kick();
+    if(t){t.classList.toggle('ping',false);void t.offsetWidth;t.classList.toggle('ping',true)}
+  }
+  function projTx(i,a,e){
+    if(ptBusy)return;
+    if(reduce){if(i>=0)openProject(i);else autoTo(function(){return nbS.getBoundingClientRect().top+scrollY-90},false,nbS);return}
+    autoStop();if(sR){cancelAnimationFrame(sR);sR=0}
+    ptBusy=true;
+    var r=a.getBoundingClientRect(),x=e&&e.clientX?e.clientX:r.left+r.width/2,yy=e&&e.clientY?e.clientY:r.top+r.height/2,
+        d=i>=0?wps[i]:null,col='#3FB44F';
+    ptx.style.setProperty('--x',x+'px');ptx.style.setProperty('--y',yy+'px');ptx.style.setProperty('--tc',col);
+    $('#ptk').textContent=i>=0?'Project '+String(i+1).padStart(2,'0')+' of '+String(wtN).padStart(2,'0'):'Why Sherwood';
+    $('#ptn').textContent=i>=0?$('b',d).textContent:'10+ platforms, one team';
+    $('#ptc').textContent=i>=0?$('.sc',d).textContent+' \u00b7 '+pds[i].querySelector('.pk').textContent:'Finance \u00b7 Real estate \u00b7 Commerce \u00b7 Industry';
+    ptx.classList.remove('out');void ptx.offsetWidth;ptx.classList.add('on');ptx.setAttribute('aria-hidden','false');
+    setTimeout(function(){projJump(i)},720);
+    setTimeout(function(){ptx.classList.add('out')},1150);
+    setTimeout(function(){ptx.classList.remove('on','out');ptx.setAttribute('aria-hidden','true');ptBusy=false;
+      var f=i>=0?wps[i]:wps[0];f&&f.focus({preventScroll:true})},1750);
   }
   function paintWhy(p){
     // tiles light strictly in order: 01..10, then NOW, then NEXT
@@ -763,7 +850,7 @@ window.SW_API=function(path,data){
   links.forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('open')})});
   var has=$('#links .has'),chv=$('.chv',has);
   $$('.dm a',has).forEach(function(a){a.addEventListener('click',function(e){
-    e.preventDefault();nav.classList.remove('open');has.classList.remove('open');has.classList.add('shut');a.blur();openProject(+a.dataset.p)})});
+    e.preventDefault();nav.classList.remove('open');has.classList.remove('open');has.classList.add('shut');a.blur();projTx(a.dataset.p==='all'?-1:+a.dataset.p,a,e)})});
   ['mouseleave','focusout'].forEach(function(t){has.addEventListener(t,function(){setTimeout(function(){if(!has.matches(':hover')&&!has.contains(document.activeElement))has.classList.remove('shut')},60)})});
   chv.addEventListener('click',function(){var o=has.classList.toggle('open');chv.setAttribute('aria-expanded',o)});
   tp.addEventListener('click',function(){autoTo(function(){return 0},false,$('#home'))});
