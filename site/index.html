@@ -317,6 +317,32 @@ window.SW_API=function(path,data){
 @media(max-width:560px){.sx-d1{display:none}.sxp{clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,30px 100%,0 calc(100% - 30px))}.sxp::after{display:none}
   .sxb .btn{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){.sxv .mov,.sxv .omov{display:none}.sxv .rg,.sxv .halo,.sxv .sr{animation:none}.sxv .rg{opacity:.3}}
+/* ===== SOC section: light, modern refresh (overrides the dark gradient + HUD frame) ===== */
+.sx{background:#fff}
+.sx::before{background:
+  radial-gradient(55% 75% at 76% 52%,rgba(63,180,79,.16),transparent 70%),
+  radial-gradient(30% 40% at 96% 4%,rgba(183,242,75,.32),transparent 70%),
+  radial-gradient(30% 45% at 2% 100%,rgba(63,180,79,.09),transparent 70%),
+  linear-gradient(180deg,#fff 0%,#F6FBF7 100%)}
+.sx::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(46,154,60,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(46,154,60,.07) 1px,transparent 1px);background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(50% 70% at 74% 50%,#000,transparent 75%);mask-image:radial-gradient(50% 70% at 74% 50%,#000,transparent 75%)}
+.sx-c1{left:-8%;top:-30%;width:40%;border:0;background:radial-gradient(closest-side,rgba(183,242,75,.22),transparent);filter:blur(30px)}
+.sx-c2{right:6%;top:8%;bottom:auto;width:44%;background:radial-gradient(closest-side,rgba(63,180,79,.22),transparent);filter:blur(50px);animation:sxdrift 14s ease-in-out infinite alternate}
+@keyframes sxdrift{to{transform:translate(-6%,10%) scale(1.08)}}
+.sxp{clip-path:none!important;border-radius:28px;overflow:hidden;
+  background:radial-gradient(120% 95% at 50% 45%,#0F2C1A 0%,#09190F 62%,#06110A 100%);
+  box-shadow:0 60px 110px -45px rgba(10,46,22,.6),0 0 0 1px rgba(183,242,75,.2),inset 0 1px 0 rgba(255,255,255,.09)}
+.sxp::before{-webkit-mask-image:radial-gradient(80% 80% at 50% 50%,#000 40%,transparent 100%);mask-image:radial-gradient(80% 80% at 50% 50%,#000 40%,transparent 100%)}
+.sxp::after{display:block!important;inset:0;border:0;border-radius:inherit;clip-path:none;background:linear-gradient(135deg,rgba(255,255,255,.09),transparent 32%,transparent 70%,rgba(183,242,75,.06))}
+.sxk{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:99px;font:700 .74rem var(--b);color:var(--ink);
+  background:rgba(255,255,255,.9);box-shadow:0 14px 30px -14px rgba(0,0,0,.5);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.sxk1{left:18px;top:18px}.sxk2{right:18px;bottom:18px}
+.sxk1 i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(63,180,79,.2);animation:lpblink2 1.6s ease-in-out infinite}
+.sxk2 svg{width:15px;height:15px;fill:none;stroke:var(--g);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:980px){.sx{background:#fff}}
+@media(max-width:560px){.sxp{border-radius:20px}.sxk{font-size:.62rem;padding:6px 10px}.sxk1{left:10px;top:10px}.sxk2{right:10px;bottom:10px}}
+@media(prefers-reduced-motion:reduce){.sx-c2,.sxk1 i{animation:none}}
 /* ===== Header "Our projects" mega menu ===== */
 .dm{width:min(880px,94vw)}
 .pmx{display:grid;grid-template-columns:220px 1fr;gap:6px;padding:8px;background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 70px -24px rgba(11,23,18,.35)}
@@ -560,7 +586,7 @@ window.SW_API=function(path,data){
     <path d="M0,-24 L19,-16 V-2 C19,11 10,20 0,24 C-10,20 -19,11 -19,-2 V-16 Z" class="sd"/>
     <path d="M-8,0 L-2,6 L9,-6" class="ck"/></g>
   </g>
-</svg></div>
+</svg><span class="sxk sxk1"><i></i>AI agent live</span><span class="sxk sxk2"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Human-approved actions</span></div>
   </div>
 </section>
 
