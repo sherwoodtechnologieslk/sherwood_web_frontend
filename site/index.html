@@ -748,7 +748,7 @@ window.SW_API=function(path,data){
         <p>We build secure, scalable fintech software, from treasury platforms and investment tools to modern digital experiences for financial institutions.</p>
       </div>
       <nav><h4>Quick links</h4><ul><li><a href="#home">Home</a></li><li><a href="#services">Products</a></li><li><a href="#about">About us</a></li><li><a href="#contact">Contact</a></li></ul></nav>
-      <nav><h4>Products</h4><ul><li><a href="#offer">Treasury Management</a></li><li><a href="#offer">Equity Management</a></li><li><a href="#offer">Wealth Management</a></li><li><a href="#offer">Financial Reporting</a></li><li><a href="#offer">View all products</a></li></ul></nav>
+      <nav><h4>Products</h4><ul><li><a href="#why" data-p="1">Treasury Management</a></li><li><a href="#why" data-p="2">Equity Management</a></li><li><a href="#why" data-p="0">Wealth Management</a></li><li><a href="#why" data-p="3">Financial Reporting</a></li></ul></nav>
       <nav><h4>Resources</h4><ul><li><a href="#services">What we offer</a></li><li><a href="#about">Company</a></li><li><a href="#contact">Support / inquiries</a></li></ul></nav>
     </div>
     <div class="fti">
@@ -1138,7 +1138,7 @@ window.SW_API=function(path,data){
   $('#bur').addEventListener('click',function(){nav.classList.toggle('open')});
   links.forEach(function(l){l.addEventListener('click',function(){nav.classList.remove('open')})});
   var has=$('#links .has'),chv=$('.chv',has);
-  $$('.dm a',has).forEach(function(a){a.addEventListener('click',function(e){
+  $$('[data-p]').forEach(function(a){a.addEventListener('click',function(e){
     e.preventDefault();nav.classList.remove('open');has.classList.remove('open');has.classList.add('shut');a.blur();projTx(a.dataset.p==='all'?-1:+a.dataset.p,a,e)})});
   ['mouseleave','focusout'].forEach(function(t){has.addEventListener(t,function(){setTimeout(function(){if(!has.matches(':hover')&&!has.contains(document.activeElement))has.classList.remove('shut')},60)})});
   chv.addEventListener('click',function(){var o=has.classList.toggle('open');chv.setAttribute('aria-expanded',o)});
