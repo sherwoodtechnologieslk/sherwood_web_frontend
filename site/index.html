@@ -343,6 +343,53 @@ window.SW_API=function(path,data){
 @media(max-width:980px){.sx{background:#fff}}
 @media(max-width:560px){.sxp{border-radius:20px}.sxk{font-size:.62rem;padding:6px 10px}.sxk1{left:10px;top:10px}.sxk2{right:10px;bottom:10px}}
 @media(prefers-reduced-motion:reduce){.sx-c2,.sxk1 i{animation:none}}
+/* ===== Who are we: banner boxes + innovation illustration ===== */
+.srl{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.vl{padding:0;overflow:hidden;justify-content:flex-start;background:#fff}
+.vl:hover{background:#fff;border-color:color-mix(in srgb,var(--tc) 45%,transparent);color:inherit;box-shadow:0 30px 50px -30px color-mix(in srgb,var(--tc) 60%,transparent)}
+.vl:hover span{color:var(--mute)}
+.vlt{position:relative;height:118px;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 28%,#fff),color-mix(in srgb,var(--tc) 8%,#fff))}
+.vlt::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--tc) 45%,transparent) 1.2px,transparent 1.5px);background-size:18px 18px;-webkit-mask-image:linear-gradient(100deg,transparent 10%,#000 70%);mask-image:linear-gradient(100deg,transparent 10%,#000 70%)}
+.vlt .r1,.vlt .r2{position:absolute;border-radius:50%;transition:transform 1s var(--ease)}
+.vlt .r1{left:-60px;top:-80px;width:200px;height:200px;border:2px solid color-mix(in srgb,var(--tc) 40%,transparent)}
+.vlt .r2{left:70px;top:30px;width:100px;height:100px;border:2px dashed color-mix(in srgb,var(--tc) 55%,transparent);transform:rotate(-30deg)}
+.vl:hover .vlt .r2{transform:rotate(60deg) scale(1.1)}
+.vli{position:absolute;right:20px;bottom:18px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#fff;box-shadow:0 12px 24px -12px color-mix(in srgb,var(--tc) 80%,transparent);transition:transform .45s var(--ease)}
+.vl:hover .vli{transform:translateY(-4px) rotate(-6deg)}
+.vli svg{width:26px;height:26px;fill:none;stroke:var(--tc);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vlb{padding:22px 26px 26px}
+.vlb b{color:var(--ink)}
+.abhd{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.abv{position:relative;max-width:470px;width:100%;justify-self:end}
+.abv svg{display:block;width:100%;height:auto;overflow:visible}
+.abv .abo{fill:none;stroke:rgba(46,154,60,.28);stroke-width:1.4;stroke-dasharray:3 7}
+.abv .abo2{fill:none;stroke:rgba(46,154,60,.18);stroke-width:1}
+.abv .abo3{fill:none;stroke:rgba(46,154,60,.12);stroke-width:1;stroke-dasharray:1 9}
+.abv .abrot{transform-box:view-box;transform-origin:230px 165px;animation:abspin 40s linear infinite}
+.abv .cr{animation:abspin 40s linear infinite reverse}
+.abv .cr circle{fill:#fff;stroke:var(--c);stroke-width:2;filter:drop-shadow(0 10px 14px rgba(10,46,22,.16))}
+.abv .cr g{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.abv .absp line{stroke:rgba(46,154,60,.3);stroke-width:1.4;stroke-dasharray:2 6;animation:abflow 1.4s linear infinite}
+@keyframes abspin{to{transform:rotate(360deg)}}
+@keyframes abflow{to{stroke-dashoffset:-16}}
+.abv .abh0{transform-box:fill-box;transform-origin:center;animation:abglow 3.4s ease-in-out infinite}
+@keyframes abglow{50%{transform:scale(1.12);opacity:.75}}
+.abv .abbulb{fill:url(#abB);stroke:#2E9A3C;stroke-width:3;filter:drop-shadow(0 18px 24px rgba(10,46,22,.2))}
+.abv .abfil{fill:none;stroke:#3FB44F;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:90;animation:abdraw 4s ease-in-out infinite}
+@keyframes abdraw{0%{stroke-dashoffset:90}40%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-90}}
+.abv .abnd{fill:#B7F24B;stroke:#2E9A3C;stroke-width:1.5;animation:abblink 2s ease-in-out infinite}
+@keyframes abblink{50%{fill:#fff}}
+.abv .abbase{fill:#0F3D1C}
+.abv .absk circle{fill:#B7F24B;opacity:0;animation:abspark 3.2s ease-out infinite}
+@keyframes abspark{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-46px)}}
+.abst{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:6px}
+.abst span{padding:6px 13px;border-radius:99px;background:var(--soft);border:1px solid var(--line);font:700 .76rem var(--h);color:var(--mute);animation:abstep 8s infinite}
+.abst span:nth-of-type(2){animation-delay:2s}.abst span:nth-of-type(3){animation-delay:4s}.abst span:nth-of-type(4){animation-delay:6s}
+.abst i{width:18px;height:2px;border-radius:2px;background:var(--line)}
+@keyframes abstep{0%,22%{background:var(--g);border-color:var(--g);color:#fff;box-shadow:0 8px 18px -8px rgba(63,180,79,.8)}26%,100%{background:var(--soft);border-color:var(--line);color:var(--mute);box-shadow:none}}
+@media(max-width:980px){.abhd{grid-template-columns:1fr;gap:10px}.abv{justify-self:center;max-width:400px}}
+@media(max-width:560px){.abst span{font-size:.68rem;padding:5px 10px}.abst i{width:10px}}
+@media(prefers-reduced-motion:reduce){.abv *{animation:none!important}.abv .abfil{stroke-dashoffset:0}.abst span:first-of-type{background:var(--g);color:#fff}}
 /* ===== Header "Our projects" mega menu ===== */
 .dm{width:min(880px,94vw)}
 .pmx{display:grid;grid-template-columns:220px 1fr;gap:6px;padding:8px;background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 70px -24px rgba(11,23,18,.35)}
@@ -358,7 +405,7 @@ window.SW_API=function(path,data){
 .pma:hover .pmar{transform:translateX(3px)}
 .pmc{display:grid;grid-template-columns:1fr 1fr;gap:4px 6px;padding:6px 4px 4px}
 .pmg{display:flex;flex-direction:column;gap:2px;min-width:0}
-.pmg h5{font:700 .68rem var(--h);letter-spacing:.13em;text-transform:uppercase;color:var(--mute);padding:10px 12px 6px}
+.pmg h5{display:inline-flex;align-self:flex-start;justify-self:start;width:max-content;max-width:calc(100% - 20px);align-items:center;gap:7px;margin:8px 0 6px 10px;padding:6px 13px;border-radius:99px;background:#214A95;color:#fff;font:700 .64rem var(--h);letter-spacing:.13em;text-transform:uppercase;box-shadow:0 8px 18px -10px rgba(33,74,149,.7)}.pmg h5::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;opacity:.85}
 .pmg h5:not(:first-child){margin-top:6px;border-top:1px solid var(--line);padding-top:14px}
 .links .dm a.pmi{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:12px;border:0;background:none;color:var(--ink);font-size:13.5px;line-height:1.25;transform:none;transition:background .25s}
 .links .dm a.pmi:hover,.links .dm a.pmi:focus-visible{background:var(--soft);transform:none;outline:0}
@@ -378,7 +425,7 @@ window.SW_API=function(path,data){
   .pmx{grid-template-columns:1fr;padding:2px 0 6px;border:0;box-shadow:none;background:none}
   .pmf{display:none}
   .pmc{grid-template-columns:1fr;padding:0}
-  .pmg h5{padding:8px 10px 4px}
+  .pmg h5{margin:6px 0 4px 8px}
   .pmg h5:not(:first-child){margin-top:2px;padding-top:10px}
   .links .dm a.pmi{padding:8px 10px}
   .pmi .pmar{display:none}
@@ -470,7 +517,7 @@ window.SW_API=function(path,data){
 <header class="nav" id="nav">
   <div class="in">
     <a href="#home" class="logo" aria-label="Sherwood Technologies home"><img src="/Code_Generated_Image.jpeg" alt="Sherwood Technologies" width="1895" height="512"></a>
-    <nav class="links" id="links" aria-label="Pages"><span class="ind"></span><a href="#home">Home</a><span class="has"><a href="#services">Services<svg class="cv" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 3.6 3 3 3-3"/></svg></a><button type="button" class="chv" aria-label="Show our projects" aria-expanded="false">Projects</button><div class="dm"><div class="pmx"><div class="pmf"><span class="pmt">Our projects</span><b>9 platforms delivered as one team</b><p>Finance, real estate, commerce and industry, built and supported by the same in-house team.</p><a href="#why" class="pma" data-p="all">View all projects<svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pmc"><div class="pmg"><h5>Finance</h5><a href="#why" class="pmi" data-p="0"><i>01</i><span><b>Wealth management portal</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="1"><i>02</i><span><b>Treasury management system</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="2"><i>03</i><span><b>Equity management platform</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="3"><i>04</i><span><b>Financial reporting engine</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pmg"><h5>Real estate &amp; commerce</h5><a href="#why" class="pmi" data-p="4"><i>05</i><span><b>Plot-sales CRM</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="5"><i>06</i><span><b>Auction &amp; classifieds marketplace</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="6"><i>07</i><span><b>Service-provider marketplace</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><h5>Industry &amp; data</h5><a href="#why" class="pmi" data-p="7"><i>08</i><span><b>Manufacturing and process monitoring dashboard</b><small>Real-time web</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="8"><i>09</i><span><b>Market research data platform</b><small>AI-powered web</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div></div></span><a href="#process">Process</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+    <nav class="links" id="links" aria-label="Pages"><span class="ind"></span><a href="#home">Home</a><span class="has"><a href="#services">Products<svg class="cv" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 3.6 3 3 3-3"/></svg></a><button type="button" class="chv" aria-label="Show our projects" aria-expanded="false">Projects</button><div class="dm"><div class="pmx"><div class="pmf"><b>9 platforms delivered as one team</b><p>Finance, real estate, ecommerce and industry, built and supported by the same in-house team.</p><a href="#why" class="pma" data-p="all">View all projects<svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pmc"><div class="pmg"><h5>Finance</h5><a href="#why" class="pmi" data-p="0"><i>01</i><span><b>Wealth management portal</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="1"><i>02</i><span><b>Treasury management system</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="2"><i>03</i><span><b>Equity management platform</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="3"><i>04</i><span><b>Financial reporting engine</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pmg"><h5>Real estate &amp; ecommerce</h5><a href="#why" class="pmi" data-p="4"><i>05</i><span><b>Plot-sales CRM</b><small>Web platform</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="5"><i>06</i><span><b>Auction &amp; classifieds marketplace</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="6"><i>07</i><span><b>Service-provider marketplace</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><h5>Industry &amp; data</h5><a href="#why" class="pmi" data-p="7"><i>08</i><span><b>Manufacturing and process monitoring dashboard</b><small>Web + Mobile</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#why" class="pmi" data-p="8"><i>09</i><span><b>Market research data platform</b><small>AI-powered web</small></span><svg class="pmar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div></div></span><a href="#process">Process</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
     <a href="#contact" class="btn p s" data-consult>Book Consultation</a>
     <button class="bur" id="bur" aria-label="Open menu">☰</button>
   </div>
@@ -586,7 +633,7 @@ window.SW_API=function(path,data){
     <path d="M0,-24 L19,-16 V-2 C19,11 10,20 0,24 C-10,20 -19,11 -19,-2 V-16 Z" class="sd"/>
     <path d="M-8,0 L-2,6 L9,-6" class="ck"/></g>
   </g>
-</svg><span class="sxk sxk1"><i></i>AI agent live</span><span class="sxk sxk2"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Human-approved actions</span></div>
+</svg><span class="sxk sxk1"><i></i>AI agent live</span></div>
   </div>
 </section>
 
@@ -595,15 +642,15 @@ window.SW_API=function(path,data){
     <div class="sh-head"><div><span class="tag rv">What we offer</span><h2 class="rv">Professional services to build, optimize and manage your <span class="gr">fintech infrastructure</span></h2></div></div>
     <div class="stack" id="stack">
       <article class="sk" style="--i:0"><div>
-        <div><span class="n">01</span><h3>Software Development</h3><p>Custom software tailored to the specific needs of businesses and financial institutions. Secure, scalable, high-performance applications that improve operational efficiency and support business growth.</p><div class="chips"><span>Secure</span><span>Scalable</span><span>High-performance</span></div></div>
+        <div><h3>Software Development</h3><p>Custom software tailored to the specific needs of businesses and financial institutions. Secure, scalable, high-performance applications that improve operational efficiency and support business growth.</p><div class="chips"><span>Secure</span><span>Scalable</span><span>High-performance</span></div></div>
         <figure class="vis ph"><img src="img/software.webp" alt="Developer workspace with code open on a large monitor" loading="lazy" decoding="async"><figcaption><s></s>Custom-built software</figcaption></figure>
       </div></article>
       <article class="sk" style="--i:1"><div>
-        <div><span class="n">02</span><h3>Mobile Application Development</h3><p>Modern, user-friendly mobile applications for iOS and Android. We design and build solutions that help businesses deliver seamless digital experiences to their customers.</p><div class="chips"><span>iOS</span><span>Android</span><span>Seamless UX</span></div></div>
+        <div><h3>Mobile Application Development</h3><p>Modern, user-friendly mobile applications for iOS and Android. We design and build solutions that help businesses deliver seamless digital experiences to their customers.</p><div class="chips"><span>iOS</span><span>Android</span><span>Seamless UX</span></div></div>
         <figure class="vis ph"><img src="img/mobile.webp" alt="Hand holding a smartphone showing a clean mobile app dashboard" loading="lazy" decoding="async"><figcaption><s></s>iOS &amp; Android apps</figcaption></figure>
       </div></article>
       <article class="sk" style="--i:2"><div>
-        <div><span class="n">03</span><h3>Web Application Development</h3><p>Responsive web applications, from internal dashboards and portals to customer-facing platforms, built on modern stacks and solid architecture that stays fast and reliable as you scale.</p><div class="chips"><span>Performance</span><span>Security</span><span>Accessibility</span><span>Maintainability</span></div></div>
+        <div><h3>Web Application Development</h3><p>Responsive web applications, from internal dashboards and portals to customer-facing platforms, built on modern stacks and solid architecture that stays fast and reliable as you scale.</p><div class="chips"><span>Performance</span><span>Security</span><span>Accessibility</span><span>Maintainability</span></div></div>
         <figure class="vis ph"><img src="img/web.webp" alt="Website displayed on a desktop monitor beside a laptop" loading="lazy" decoding="async"><figcaption><s></s>Responsive web platforms</figcaption></figure>
       </div></article>
     </div>
@@ -635,14 +682,14 @@ window.SW_API=function(path,data){
 <a href="#contact" class="wt nx" data-consult><div><em>NEXT</em><b>Yours could be next</b></div><span class="ar">Book a consultation <span style="margin:0">→</span></span></a>
       </div>
       <div class="wdp">
-<article class="pd" style="--tc:#3FB44F"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web platform</span><span class="bg">01</span></div><div class="tx"><small>Project 01 of 09</small><h3>Wealth management portal</h3><p>A secure, centralised client portal that brings portfolios, holdings, asset allocation and performance reporting into a single, transparent view. It gives advisors and clients timely access to accurate information, supporting better-informed investment decisions and stronger client relationships.</p></div></article>
+<article class="pd" style="--tc:#3FB44F"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web + Mobile</span><span class="bg">01</span></div><div class="tx"><small>Project 01 of 09</small><h3>Wealth management portal</h3><p>A secure, centralised client portal that brings portfolios, holdings, asset allocation and performance reporting into a single, transparent view. It gives advisors and clients timely access to accurate information, supporting better-informed investment decisions and stronger client relationships.</p></div></article>
 <article class="pd" style="--tc:#2F7BF0"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web platform</span><span class="bg">02</span></div><div class="tx"><small>Project 02 of 09</small><h3>Treasury management system</h3><p>A unified platform for managing cash positions, bank accounts, liquidity forecasts and funding activities across the organisation. With real-time visibility and structured workflows, finance teams can reduce risk, improve cash utilisation and make confident financial decisions.</p></div></article>
-<article class="pd" style="--tc:#8B5CF6"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web platform</span><span class="bg">03</span></div><div class="tx"><small>Project 03 of 09</small><h3>Equity management platform</h3><p>A structured system for maintaining shareholder records, cap tables, share issuances and equity transactions with accuracy and a complete audit trail. It replaces manual spreadsheets with a reliable single source of truth, simplifying compliance and investor reporting.</p></div></article>
+<article class="pd" style="--tc:#8B5CF6"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web + Mobile</span><span class="bg">03</span></div><div class="tx"><small>Project 03 of 09</small><h3>Equity management platform</h3><p>A structured system for maintaining shareholder records, cap tables, share issuances and equity transactions with accuracy and a complete audit trail. It replaces manual spreadsheets with a reliable single source of truth, simplifying compliance and investor reporting.</p></div></article>
 <article class="pd" style="--tc:#F28A1E"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web platform</span><span class="bg">04</span></div><div class="tx"><small>Project 04 of 09</small><h3>Financial reporting engine</h3><p>Automates the consolidation of financial data from multiple sources into accurate, standardised reports for management, boards and stakeholders. By reducing manual effort and reporting errors, it shortens reporting cycles and improves confidence in the numbers.</p></div></article>
 <article class="pd" style="--tc:#4F46E5"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web platform</span><span class="bg">05</span></div><div class="tx"><small>Project 05 of 09</small><h3>Plot-sales CRM</h3><p>An end-to-end system for managing leads, site visits, bookings, payment schedules and customer communication in real estate plot sales. It gives sales teams a clear pipeline and gives management full visibility of inventory, collections and performance.</p></div></article>
 <article class="pd" style="--tc:#F43F8E"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web + Mobile</span><span class="bg">06</span></div><div class="tx"><small>Project 06 of 09</small><h3>Auction &amp; classifieds marketplace</h3><p>A web and mobile marketplace that enables secure listings, real-time competitive bidding and seamless transactions between buyers and sellers. Built for scale and trust, it includes user management, notifications and payment-ready workflows.</p></div></article>
 <article class="pd" style="--tc:#14B8A6"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web + Mobile</span><span class="bg">07</span></div><div class="tx"><small>Project 07 of 09</small><h3>Service-provider marketplace</h3><p>A web and mobile platform that connects customers with verified service providers through streamlined search, booking and secure payments. It helps providers grow their business while giving customers a reliable, convenient way to find and hire trusted professionals.</p></div></article>
-<article class="pd" style="--tc:#2F7BF0"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Real-time web</span><span class="bg">08</span></div><div class="tx"><small>Project 08 of 09</small><h3>Manufacturing and process monitoring dashboard</h3><p>A real-time web dashboard providing live visibility into production lines, equipment status, output and operational performance. Alerts and analytics enable early detection of issues, reduced downtime and data-driven improvements on the factory floor.</p></div></article>
+<article class="pd" style="--tc:#2F7BF0"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">Web + Mobile</span><span class="bg">08</span></div><div class="tx"><small>Project 08 of 09</small><h3>Manufacturing and process monitoring dashboard</h3><p>A real-time web dashboard providing live visibility into production lines, equipment status, output and operational performance. Alerts and analytics enable early detection of issues, reduced downtime and data-driven improvements on the factory floor.</p></div></article>
 <article class="pd" style="--tc:#8B5CF6"><div class="vz"><i class="r1"></i><i class="r2"></i><span class="tg">AI-powered web</span><span class="bg">09</span></div><div class="tx"><small>Project 09 of 09</small><h3>Market research data platform</h3><p>An AI-powered platform that collects, structures and analyses market data from multiple sources to uncover trends and opportunities. It turns large volumes of raw information into clear, actionable insights that support strategic planning and faster decisions.</p></div></article>
       </div>
     </div>
@@ -666,14 +713,31 @@ window.SW_API=function(path,data){
 
 <section class="sec" id="about" style="padding-top:20px">
   <div class="w">
+    <div class="abhd"><div>
     <span class="tag rv">Who are we</span>
-    <h2 class="rv" style="margin-top:16px;max-width:820px">Innovators, thinkers and <span class="gr">builders</span></h2>
-    <p class="sub rv">At Sherwood Technologies, everything we create is driven by a passionate team committed to transforming bold ideas into powerful digital realities. As a unified force, we don't just deliver solutions. We build lasting partnerships and drive meaningful impact.</p>
+      <h2 class="rv" style="margin-top:16px;max-width:820px">Innovators, thinkers and <span class="gr">builders</span></h2>
+      <p class="sub rv">At Sherwood Technologies, everything we create is driven by a passionate team committed to transforming bold ideas into powerful digital realities. As a unified force, we don't just deliver solutions. We build lasting partnerships and drive meaningful impact.</p>
+    </div>
+    <div class="abv rv" style="--d:.12s" aria-hidden="true">
+      <svg viewBox="0 0 460 330">
+        <defs><radialGradient id="abG"><stop offset="0" stop-color="#B7F24B" stop-opacity=".55"/><stop offset=".55" stop-color="#3FB44F" stop-opacity=".14"/><stop offset="1" stop-color="#3FB44F" stop-opacity="0"/></radialGradient>
+        <linearGradient id="abB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E8F5E4"/></linearGradient></defs>
+        <circle class="abh0" cx="230" cy="165" r="110" fill="url(#abG)"/>
+        <circle class="abo" cx="230" cy="165" r="128"/><circle class="abo2" cx="230" cy="165" r="86"/><circle class="abo3" cx="230" cy="165" r="156"/>
+        <g class="abrot"><g class="absp"><line x1="230" y1="165" x2="334.0" y2="165.0"/><line x1="230" y1="165" x2="230.0" y2="269.0"/><line x1="230" y1="165" x2="126.0" y2="165.0"/><line x1="230" y1="165" x2="230.0" y2="61.0"/></g><g transform="translate(358.0 165.0)"><g class="cr"><circle r="24" style="--c:#3FB44F"/><g transform="translate(-11 -11) scale(.92)" style="stroke:#3FB44F"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1V17h5v-1.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/></g></g></g><g transform="translate(230.0 293.0)"><g class="cr"><circle r="24" style="--c:#2F7BF0"/><g transform="translate(-11 -11) scale(.92)" style="stroke:#2F7BF0"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></g></g></g><g transform="translate(102.0 165.0)"><g class="cr"><circle r="24" style="--c:#8B5CF6"/><g transform="translate(-11 -11) scale(.92)" style="stroke:#8B5CF6"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></g></g></g><g transform="translate(230.0 37.0)"><g class="cr"><circle r="24" style="--c:#F28A1E"/><g transform="translate(-11 -11) scale(.92)" style="stroke:#F28A1E"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/></g></g></g></g>
+        <g class="absk"><circle cx="214" cy="120" r="2.2" style="animation-delay:0s"/><circle cx="230" cy="120" r="1.6" style="animation-delay:0.7s"/><circle cx="246" cy="120" r="2.4" style="animation-delay:1.3s"/><circle cx="222" cy="120" r="1.4" style="animation-delay:2s"/><circle cx="240" cy="120" r="1.8" style="animation-delay:2.6s"/></g>
+        <path class="abbulb" d="M230 112a44 44 0 0 0-26 79.5c4.3 3.4 7 8.3 7 13.8V212h38v-6.7c0-5.5 2.7-10.4 7-13.8A44 44 0 0 0 230 112z"/>
+        <path class="abfil" d="M216 206v-24l14-14 14 14v24M230 168v-14"/><circle class="abnd" cx="230" cy="152" r="4"/><circle class="abnd" cx="216" cy="182" r="3"/><circle class="abnd" cx="244" cy="182" r="3"/>
+        <rect class="abbase" x="213" y="215" width="34" height="7" rx="3.5"/><rect class="abbase" x="217" y="225" width="26" height="7" rx="3.5"/>
+      </svg>
+      <div class="abst"><span>Idea</span><i></i><span>Design</span><i></i><span>Build</span><i></i><span>Scale</span></div>
+    </div>
+    </div>
     <div class="ab">
-      <div class="vl rv"><em>01</em><b>Innovators</b><span>Fresh thinking applied to real financial problems.</span></div>
-      <div class="vl rv" style="--d:.08s"><em>02</em><b>Thinkers</b><span>Solid architecture before a single line of code.</span></div>
-      <div class="vl rv" style="--d:.16s"><em>03</em><b>Builders</b><span>Ideas shipped as dependable, polished products.</span></div>
-      <div class="vl rv" style="--d:.24s"><em>04</em><b>Partners</b><span>Long-term relationships, not one-off projects.</span></div>
+      <div class="vl rv" style="--tc:#3FB44F"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1V17h5v-1.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/></svg></span></div><div class="vlb"><b>Innovators</b><span>Fresh thinking applied to real financial problems.</span></div></div>
+      <div class="vl rv" style="--d:.08s;--tc:#2F7BF0"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span></div><div class="vlb"><b>Thinkers</b><span>Solid architecture before a single line of code.</span></div></div>
+      <div class="vl rv" style="--d:.16s;--tc:#8B5CF6"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span></div><div class="vlb"><b>Builders</b><span>Ideas shipped as dependable, polished products.</span></div></div>
+      <div class="vl rv" style="--d:.24s;--tc:#F28A1E"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/></svg></span></div><div class="vlb"><b>Partners</b><span>Long-term relationships, not one-off projects.</span></div></div>
     </div>
 </div>
   </div>
@@ -683,7 +747,7 @@ window.SW_API=function(path,data){
   <div class="w"><div class="cb rv">
     <div><span class="tag">Contact us</span><h2>Let's build what's next.</h2>
       <p class="sub">Reach out for consultations, project inquiries, or product demos. We'll connect you with the right team quickly.</p>
-      <div class="loc"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Head office</b><span>No 100/1, Elvitigala Mawatha, Colombo 08.<br>Remote engagements supported across regions.</span></div></div>
+      <div class="loc"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Head office</b><span>No 100/1, Elvitigala Mawatha, Colombo 08, Sri Lanka.<br>Remote engagements supported across regions.</span></div></div>
       <div class="loc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Email &amp; phone</b><span>billing@sherwoodtechnologies.lk<br>+94 77 739 3437</span></div></div></div>
     <form id="form" novalidate>
       <div class="fhd fa"><i class="fic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12Z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></svg></i>
@@ -692,7 +756,7 @@ window.SW_API=function(path,data){
         <label class="fl"><span>Your name *</span><input id="n" autocomplete="name" placeholder="e.g. Nimal Perera"></label>
         <label class="fl"><span>Work email *</span><input id="e" type="email" autocomplete="email" placeholder="you@company.com"></label>
       </div>
-      <fieldset class="chips fa"><legend>What do you need?</legend>
+      <fieldset class="chips fa"><legend class="srl">What do you need?</legend>
         <label><input type="radio" name="type" value="Book a demo" checked><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M10.5 8.2v3.6l3-1.8z"/></svg>Book a demo</span></label>
         <label><input type="radio" name="type" value="Project inquiry"><span><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>Project inquiry</span></label>
         <label><input type="radio" name="type" value="Consultation"><span><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>Consultation</span></label>
@@ -723,12 +787,12 @@ window.SW_API=function(path,data){
         <a href="#home" class="ftl" aria-label="Sherwood Technologies"><img src="/Code_Generated_Image.jpeg" alt="Sherwood Technologies" width="1895" height="512"></a>
         <p>We build secure, scalable fintech software, from treasury platforms and investment tools to modern digital experiences for financial institutions.</p>
       </div>
-      <nav><h4>Quick links</h4><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About us</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <nav><h4>Quick links</h4><ul><li><a href="#home">Home</a></li><li><a href="#services">Products</a></li><li><a href="#about">About us</a></li><li><a href="#contact">Contact</a></li></ul></nav>
       <nav><h4>Products</h4><ul><li><a href="#offer">Treasury Management</a></li><li><a href="#offer">Equity Management</a></li><li><a href="#offer">Wealth Management</a></li><li><a href="#offer">Financial Reporting</a></li><li><a href="#offer">View all products</a></li></ul></nav>
       <nav><h4>Resources</h4><ul><li><a href="#services">What we offer</a></li><li><a href="#about">Company</a></li><li><a href="#contact">Support / inquiries</a></li></ul></nav>
     </div>
     <div class="fti">
-      <div><i><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><small>Head office</small><p>No 100/1, Elvitigala Mawatha, Colombo 08.</p></div>
+      <div><i><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></i><small>Head office</small><p>No 100/1, Elvitigala Mawatha, Colombo 08, Sri Lanka.</p></div>
       <a href="mailto:billing@sherwoodtechnologies.lk"><i><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></i><small>Email</small><p>billing@sherwoodtechnologies.lk</p></a>
       <a href="tel:+94777393437"><i><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></i><small>Phone</small><p>+94 77 739 3437</p></a>
     </div>
