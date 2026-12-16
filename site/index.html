@@ -348,16 +348,19 @@ window.SW_API=function(path,data){
 .vl{padding:0;overflow:hidden;justify-content:flex-start;background:#fff}
 .vl:hover{background:#fff;border-color:color-mix(in srgb,var(--tc) 45%,transparent);color:inherit;box-shadow:0 30px 50px -30px color-mix(in srgb,var(--tc) 60%,transparent)}
 .vl:hover span{color:var(--mute)}
-.vlt{position:relative;height:118px;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 28%,#fff),color-mix(in srgb,var(--tc) 8%,#fff))}
+.vlt{position:relative;height:132px;overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 28%,#fff),color-mix(in srgb,var(--tc) 8%,#fff))}
 .vlt::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--tc) 45%,transparent) 1.2px,transparent 1.5px);background-size:18px 18px;-webkit-mask-image:linear-gradient(100deg,transparent 10%,#000 70%);mask-image:linear-gradient(100deg,transparent 10%,#000 70%)}
 .vlt .r1,.vlt .r2{position:absolute;border-radius:50%;transition:transform 1s var(--ease)}
-.vlt .r1{left:-60px;top:-80px;width:200px;height:200px;border:2px solid color-mix(in srgb,var(--tc) 40%,transparent)}
-.vlt .r2{left:70px;top:30px;width:100px;height:100px;border:2px dashed color-mix(in srgb,var(--tc) 55%,transparent);transform:rotate(-30deg)}
+.vlt .r1{right:-70px;top:-90px;width:200px;height:200px;border:2px solid color-mix(in srgb,var(--tc) 40%,transparent)}
+.vlt .r2{right:44px;top:-22px;width:100px;height:100px;border:2px dashed color-mix(in srgb,var(--tc) 55%,transparent);transform:rotate(-30deg)}
 .vl:hover .vlt .r2{transform:rotate(60deg) scale(1.1)}
 .vli{position:absolute;right:20px;bottom:18px;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:#fff;box-shadow:0 12px 24px -12px color-mix(in srgb,var(--tc) 80%,transparent);transition:transform .45s var(--ease)}
 .vl:hover .vli{transform:translateY(-4px) rotate(-6deg)}
 .vli svg{width:26px;height:26px;fill:none;stroke:var(--tc);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.vlb{padding:22px 26px 26px}
+.vlb{padding:18px 26px 26px}
+.vl .vln{position:absolute;left:24px;bottom:20px;margin:0;font:800 1.5rem/1 var(--h);letter-spacing:-.035em;color:color-mix(in srgb,var(--tc) 38%,#0C1A11)}
+.vl .vln::before{content:"";display:block;width:26px;height:4px;border-radius:4px;background:var(--tc);margin-bottom:10px;transition:width .45s var(--ease)}
+.vl:hover .vln::before{width:44px}
 .vlb b{color:var(--ink)}
 .abhd{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
 .abv{position:relative;max-width:540px;width:100%;justify-self:end;aspect-ratio:540/420}
@@ -695,10 +698,10 @@ window.SW_API=function(path,data){
     <div class="abv rv" style="--d:.12s" aria-hidden="true"><canvas id="abCv"></canvas></div>
     </div>
     <div class="ab">
-      <div class="vl rv" style="--tc:#3FB44F"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1V17h5v-1.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/></svg></span></div><div class="vlb"><b>Innovators</b><span>Fresh thinking applied to real financial problems.</span></div></div>
-      <div class="vl rv" style="--d:.08s;--tc:#2F7BF0"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span></div><div class="vlb"><b>Thinkers</b><span>Solid architecture before a single line of code.</span></div></div>
-      <div class="vl rv" style="--d:.16s;--tc:#8B5CF6"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span></div><div class="vlb"><b>Builders</b><span>Ideas shipped as dependable, polished products.</span></div></div>
-      <div class="vl rv" style="--d:.24s;--tc:#F28A1E"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/></svg></span></div><div class="vlb"><b>Partners</b><span>Long-term relationships, not one-off projects.</span></div></div>
+      <div class="vl rv" style="--tc:#3FB44F"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1V17h5v-1.1c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/></svg></span><b class="vln">Innovators</b></div><div class="vlb"><span>Fresh thinking applied to real financial problems.</span></div></div>
+      <div class="vl rv" style="--d:.08s;--tc:#2F7BF0"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span><b class="vln">Thinkers</b></div><div class="vlb"><span>Solid architecture before a single line of code.</span></div></div>
+      <div class="vl rv" style="--d:.16s;--tc:#8B5CF6"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><b class="vln">Builders</b></div><div class="vlb"><span>Ideas shipped as dependable, polished products.</span></div></div>
+      <div class="vl rv" style="--d:.24s;--tc:#F28A1E"><div class="vlt"><i class="r1"></i><i class="r2"></i><span class="vli"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/></svg></span><b class="vln">Partners</b></div><div class="vlb"><span>Long-term relationships, not one-off projects.</span></div></div>
     </div>
 </div>
   </div>
@@ -936,13 +939,13 @@ window.SW_API=function(path,data){
   function projJump(i){
     var t=wps[i];
     $$('#why .rv').forEach(function(e){e.classList.add('in')});
-    function y(){if(i<0)return nbS.getBoundingClientRect().top+scrollY-90;return pinWhy()?whyTarget():t.getBoundingClientRect().top+scrollY-innerHeight/2+t.offsetHeight/2}
+    function y(){if(i<0&&!pinWhy())return nbS.getBoundingClientRect().top+scrollY-90;return pinWhy()?whyTarget():t.getBoundingClientRect().top+scrollY-innerHeight/2+t.offsetHeight/2}
     for(var k=0;k<2;k++){scrollTo({top:cl(Math.round(y()),0,sMax()),behavior:'instant'});sC=sT=scrollY;snap()}  // second pass settles any layout the first jump changed
-    hov=-1;foc=i;if(i>=0)applyHV(true);kick();
+    hov=-1;foc=i<0?0:i;applyHV(true);kick();
   }
   function projTx(i,a,e){
     if(ptBusy)return;
-    if(reduce){if(i>=0)openProject(i);else autoTo(function(){return nbS.getBoundingClientRect().top+scrollY-90},false,nbS);return}
+    if(reduce){if(i>=0)openProject(i);else autoTo(function(){return pinWhy()?whyTarget():nbS.getBoundingClientRect().top+scrollY-90},false,nbS);return}
     autoStop();if(sR){cancelAnimationFrame(sR);sR=0}
     ptBusy=true;
     var r=a.getBoundingClientRect(),x=e&&e.clientX?e.clientX:r.left+r.width/2,yy=e&&e.clientY?e.clientY:r.top+r.height/2,
@@ -1076,7 +1079,7 @@ window.SW_API=function(path,data){
   $$('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){
     var id=a.getAttribute('href');if(a.hasAttribute('data-consult')||a.hasAttribute('data-p')||id==='#'||e.metaKey||e.ctrlKey)return;
     var t=$(id);if(!t)return;e.preventDefault();
-    var off=id==='#home'?0:(id==='#offer'?0:90);autoTo(function(){return id==='#home'?0:t.getBoundingClientRect().top+scrollY-off},false,t);
+    var off=id==='#home'?0:(id==='#offer'?0:(id==='#services'?132-(parseFloat(getComputedStyle(t).paddingTop)||0):90));autoTo(function(){return id==='#home'?0:t.getBoundingClientRect().top+scrollY-off},false,t);
   })});
 
   // ---- consultation pop-up ----
