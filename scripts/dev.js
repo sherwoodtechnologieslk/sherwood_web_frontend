@@ -8,7 +8,7 @@ const API = new URL(process.env.API_URL || "http://localhost:4000");
 const root = path.join(__dirname, "..", "site");
 const types = {
   ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
-  ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml", ".ico": "image/x-icon",
+  ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml", ".ico": "image/x-icon",
 };
 
 http.createServer((req, res) => {
