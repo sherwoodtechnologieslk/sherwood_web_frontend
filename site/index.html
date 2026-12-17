@@ -120,8 +120,10 @@ window.SW_API=function(path,data){
 .cx{position:absolute;inset:0}
 .cxi{position:absolute;left:0;top:50%;width:600px;height:620px;margin-top:-310px;transform-origin:0 50%;perspective:1800px}
 @media(min-width:981px){.hx .stage{height:min(clamp(460px,45vw,690px),80vh)}}
-.cxs{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-19deg) rotateX(9deg) rotateZ(1deg);transition:transform 1.2s var(--ease)}
-.stage:hover .cxs{transform:rotateY(-3deg) rotateX(1.5deg)}
+.cxs{position:absolute;inset:0;transform-style:flat;perspective:1800px}
+.cxs .cpj,.cxs .csoc{z-index:3}
+.cxs .cw{transform:rotateY(-19deg) rotateX(9deg) rotateZ(1deg);transition:transform 1.2s var(--ease)}
+.stage:hover .cxs .cw{transform:rotateY(-3deg) rotateX(1.5deg)}
 .cxs::before{content:"";position:absolute;left:40px;right:20px;top:120px;bottom:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(63,180,79,.35),rgba(183,242,75,.12) 60%,transparent);filter:blur(30px);transform:translateZ(-80px)}
 .cw{position:absolute;left:24px;top:92px;width:520px;height:440px;border-radius:20px;overflow:hidden;color:#E8F5E4;font:500 12px/1.3 var(--b);
   background:linear-gradient(160deg,#10301D 0%,#0A2215 55%,#071A10 100%);
@@ -175,7 +177,7 @@ window.SW_API=function(path,data){
 @keyframes cxrow{from{opacity:0;transform:translateY(-14px);background:rgba(183,242,75,.12)}to{opacity:1;transform:none}}
 .cwf{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:8px 16px;font:600 9.5px var(--b);letter-spacing:.1em;text-transform:uppercase;color:rgba(232,245,228,.3);border-top:1px solid rgba(255,255,255,.05)}
 .cpj,.csoc{position:absolute;border-radius:16px;background:rgba(255,255,255,.94);border:1px solid rgba(15,61,28,.1);box-shadow:0 30px 50px -26px rgba(10,46,22,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--ink)}
-.csoc{left:8px;top:516px;width:290px;padding:12px 14px 13px;transform:translateZ(80px);animation:cxfloat 8s 1s ease-in-out infinite}
+.csoc{left:8px;top:516px;width:290px;padding:12px 14px 13px;transform:none;animation:cxfloat 8s 1s ease-in-out infinite}
 @keyframes cxfloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
 .ctabs{position:relative;display:flex;gap:5px;padding:8px 16px 0}
 .ctb{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:5px;height:24px;border-radius:7px;border:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.03);
@@ -210,7 +212,7 @@ window.SW_API=function(path,data){
 #gBub circle{fill:var(--ac);fill-opacity:.35;stroke:var(--acl);stroke-width:1}
 #gBub circle.hi{fill:var(--acl);fill-opacity:.85;filter:drop-shadow(0 0 8px var(--acl))}
 #gBub text{font:700 9px var(--b);fill:#fff}
-.cpj{left:392px;top:0;width:204px;padding:13px 15px 12px;text-align:left;font:inherit;cursor:pointer;transform:translateZ(60px);animation:cxfloat 7s ease-in-out infinite;
+.cpj{left:392px;top:0;width:204px;padding:13px 15px 12px;text-align:left;font:inherit;cursor:pointer;transform:none;animation:cxfloat 7s ease-in-out infinite;
   --c:#3FB44F;border-left:3px solid var(--c)!important;transition:border-color .5s,box-shadow .35s}
 .cpj:hover{box-shadow:0 34px 56px -26px rgba(10,46,22,.65)}
 .cpj small{display:flex;align-items:center;gap:6px;font:700 9px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
@@ -241,7 +243,7 @@ window.SW_API=function(path,data){
 @media(max-width:980px){.hx .stage{height:min(150vw,640px)}}
 @media(max-width:560px){
   .cxi{left:50%;width:440px;height:640px;margin:-320px 0 0 -220px;transform-origin:50% 50%}
-  .cxs{transform:none}.stage:hover .cxs{transform:none}
+  .cxs{transform:none}.stage:hover .cxs{transform:none}.cxs .cw,.stage:hover .cxs .cw{transform:none}
   .cwh time{margin-left:auto}
   .cw{left:0;top:104px;width:440px;height:452px}
   .cpj{left:20px;top:0;width:400px;transform:none}
@@ -252,7 +254,7 @@ window.SW_API=function(path,data){
   .csoc{left:30px;width:380px;transform:none}
   .ckp b{font-size:17px}
 }
-@media(prefers-reduced-motion:reduce){.cxs,.stage:hover .cxs{transition:none}.cpj,.csoc,#cxHr,.clive i,.csb i,.ctr.in,.ctr .stt::before{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.cxs,.stage:hover .cxs,.cxs .cw{transition:none}.cpj,.csoc,#cxHr,.clive i,.csb i,.ctr.in,.ctr .stt::before{animation:none!important}}
 /* ===== Agentic AI for SOC feature section ===== */
 .sx{position:relative;overflow:hidden;isolation:isolate;min-height:min(72vh,660px);display:flex;align-items:center;padding:clamp(44px,5vw,64px) 0;
   background:linear-gradient(100deg,#fff 0%,#F4FBF2 26%,#DDF4D8 44%,#2E8F45 66%,#0E4A22 82%,#0A3519 100%)}
@@ -487,6 +489,27 @@ window.SW_API=function(path,data){
 @keyframes cring{0%{opacity:.6;transform:scale(.85)}100%{opacity:0;transform:scale(1.45)}}
 @media (prefers-reduced-motion:reduce){#form>*,.cdone,.cdone *,.cdone .mok::after{transition:none!important;animation:none!important}.cdone .mok svg{stroke-dashoffset:0}}
 .hp{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}button[aria-busy="true"]{opacity:.65;pointer-events:none}</style>
+<style>
+/* hero tag: plain text, no pill, no dot */
+.hero .tag.htag{background:none;padding:0;border-radius:0;font-size:15px}
+.hero .tag.htag::before{display:none}
+.hero .tag.htag span{color:#214A95;font-size:17px}
+/* "Let's work together" panel: white + green, with a dot wave */
+.xp{background:radial-gradient(900px 420px at 12% 0%,rgba(63,180,79,.16),transparent 70%),radial-gradient(700px 380px at 92% 8%,rgba(183,242,75,.22),transparent 70%),linear-gradient(180deg,#fff 0%,#F6FBF4 55%,#EAF6E6 100%)}
+.xp::before{width:56vmin;height:56vmin;background:radial-gradient(circle,rgba(63,180,79,.14),transparent 70%);right:-12vmin;top:-20vmin;z-index:0}
+.xp::after{opacity:.16;z-index:0}
+.xp .xg{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(120deg,var(--g),var(--gd));opacity:var(--xg,1)}
+.xp .xcv{position:absolute;left:0;right:0;bottom:0;width:100%;height:58%;z-index:1;display:block;pointer-events:none;-webkit-mask:linear-gradient(180deg,transparent 0%,#000 30%),linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(180deg,transparent 0%,#000 30%) intersect,linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.xp .xt{z-index:4}
+.xp .xc{justify-content:flex-start;padding-top:clamp(84px,15vh,160px);color:var(--ink)}
+.xp .xc .tag{background:var(--tint);color:var(--gd);border:1px solid rgba(63,180,79,.22)}
+.xp .xc .tag::before{background:var(--g)}
+.xp .xc h3{color:var(--ink)}
+.xp .xc h3 em{background:linear-gradient(100deg,var(--g) 10%,#7BCB2E 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.xp .xc p{color:var(--mute)}
+.xp .xc .btn{background:linear-gradient(120deg,var(--g),var(--gd));color:#fff;box-shadow:0 18px 40px -14px rgba(46,154,60,.75),0 0 0 6px rgba(255,255,255,.85)}
+.xp .xc .btn:hover{transform:translateY(-2px);box-shadow:0 22px 46px -14px rgba(46,154,60,.85),0 0 0 6px #fff}
+</style>
 </head>
 <body>
 <div id="bar"></div>
@@ -504,7 +527,7 @@ window.SW_API=function(path,data){
 <section class="hero hx">
   <div class="w hxg">
     <div class="hxt">
-      <div class="tag rv">Your Digital Experience Beyond Ambition</div>
+      <div class="tag rv htag">Your Digital Experience <span>Beyond Ambition</span></div>
       <h1 class="rv" style="--d:.07s">Building <span class="gr">smart software</span> for a digital future</h1>
       <p class="l rv" style="--d:.14s">Innovative software for financial institutions and businesses. Fintech platforms, mobile applications and enterprise systems that help you manage investments, optimize treasury operations and deliver modern digital services.</p>
       <div class="cta rv" style="--d:.21s"><a href="#contact" class="btn p">Book a Demo →</a><a href="#services" class="btn o">See what we offer</a></div>
@@ -639,7 +662,7 @@ window.SW_API=function(path,data){
         <h2 class="rv">One team. <em>9 platforms</em> delivered across finance, real estate and ecommerce.</h2>
         <p class="sub rv">Every project is built by the same in-house team, so what we learn on one platform makes the next one faster, safer and better.</p>
       </div>
-      <div class="big rv" id="big"><div class="bn"><span id="bnum">0</span></div><small>Projects delivered as one team</small><div class="pbar"><i id="pbar"></i></div></div>
+      <div class="big rv" id="big"><div class="bn"><span id="bnum">1</span></div><small>Projects delivered as one team</small><div class="pbar"><i id="pbar"></i></div></div>
     </div>
     <div class="wall" id="wall">
       <div class="wl">
@@ -667,7 +690,7 @@ window.SW_API=function(path,data){
       </div>
     </div>
   </div>
-  <div class="xp" id="xp" aria-hidden="true"><div class="xt"></div>
+  <div class="xp" id="xp" aria-hidden="true"><i class="xg"></i><canvas class="xcv" id="xCv"></canvas><div class="xt"></div>
     <div class="xc"><span class="tag">Let&rsquo;s work together</span><h3>Let&rsquo;s build <em>what&rsquo;s next.</em></h3><p>Tell us about your project and our team will follow up quickly.</p><a href="#contact" class="btn" data-consult tabindex="-1">Book a consultation</a></div></div>
  </div>
 </section>
@@ -902,7 +925,7 @@ window.SW_API=function(path,data){
     xw.style.transform='scale('+(1-e*.06).toFixed(4)+')';xw.style.opacity=(1-e*.7).toFixed(3);
     // new page content rises in, one line after another
     var bl=xm.x*u,bt=xm.y*u,bw=xm.W-bl-(xm.W-xm.x-xm.w)*u,bh=xm.H-bt-(xm.H-xm.y-xm.h)*u,sc=Math.min(1,.45+.55*e);
-    xc.style.opacity=e>.25?'1':'0';
+    xc.style.opacity=e>.25?'1':'0';xp.style.setProperty('--xg',cl(1-e*1.35,0,1).toFixed(3));
     xc.style.transform='translate3d('+(bl+bw/2-xm.W/2).toFixed(1)+'px,'+(bt+bh/2-xm.H/2).toFixed(1)+'px,0) scale('+sc.toFixed(4)+')';
     xk.forEach(function(el,k){var c=ease(cl((e-.28-k*.08)/.38,0,1));el.style.opacity=c.toFixed(3);el.style.transform='translate3d(0,'+((1-c)*28).toFixed(1)+'px,0)'});
     var lv=e>.95;if(lv!==xp.classList.contains('live'))xp.classList.toggle('live',lv);
@@ -962,7 +985,7 @@ window.SW_API=function(path,data){
     // tiles light strictly in order: 01..10, then NOW, then NEXT
     var n=wt.length,v=p*(n+.3);
     whyP=p;act=pinWhy()?cl(Math.floor(v-.6),0,wtN-1):0;sel();wt.forEach(function(t,k){var a=ease(cl(v-k,0,1)).toFixed(3);if(t._a!==a){t._a=a;t.style.setProperty('--a',a)}});
-    var c=cl(Math.floor(v+.15),0,wtN);if(bnum._c!==c){bnum._c=c;bnum.textContent=c;big.classList.toggle('full',c>=wtN)}
+    var c=cl(Math.floor(v+.15),1,wtN);if(bnum._c!==c){bnum._c=c;bnum.textContent=c;big.classList.toggle('full',c>=wtN)}
     pbar.style.setProperty('--p',cl(v/(wtN+1),0,1).toFixed(3));
   }
   function readLayout(){   // every layout read happens here, before any style write, so each frame reflows at most once
@@ -1330,6 +1353,51 @@ fit();addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver
 if(rm)return;
 new IntersectionObserver(function(e){vis=e[0].isIntersecting;last=0},{threshold:.05}).observe(v);
 addEventListener('pagehide',function(){try{sessionStorage.setItem('sw-wave',t)}catch(e){}});requestAnimationFrame(loop)})();
+</script>
+<script>
+/* dot wave for the "Let's work together" panel: a flat halftone dot grid with luminous ribbons flowing through it.
+   Dots near a ribbon grow and take its orange > pink > violet > indigo > teal colour; the rest stay fine pale green. */
+(function(){var cv=document.getElementById('xCv'),xp=document.getElementById('xp');if(!cv||!xp)return;
+var x=cv.getContext('2d'),W=0,H=0,dpr=1,t=0,last=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches,
+S=9,NC=0,NR=0,YC=[],B=[],NB=24*8;
+var ST=[[0,255,128,56],[.25,255,72,140],[.5,164,92,250],[.75,92,110,246],[1,22,196,186]];
+var RB=[ // ribbons: base height, amplitude, wave count, speed, phase, width, palette offset, strength
+ {y:.42,a:.16,f:1.15,s:.55,p:0,w:.07,o:0,k:1},
+ {y:.58,a:.12,f:1.7,s:-.4,p:2.1,w:.055,o:.33,k:.85},
+ {y:.74,a:.1,f:.85,s:.32,p:4.2,w:.09,o:.66,k:.7}];
+function pal(v){v=v-Math.floor(v);v=v<.5?v*2:2-v*2;for(var i=1;i<ST.length;i++)if(v<=ST[i][0]){var a=ST[i-1],b=ST[i],f=(v-a[0])/(b[0]-a[0]);return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f,a[3]+(b[3]-a[3])*f]}return ST[4].slice(1)}
+var PC=[];for(var pi=0;pi<24;pi++)PC.push(pal(pi/24));
+function fit(){dpr=Math.min(2,devicePixelRatio||1);W=cv.offsetWidth;H=cv.offsetHeight;if(!W||!H)return;
+ cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);x.setTransform(dpr,0,0,dpr,0,0);
+ NC=Math.ceil(W/S)+1;NR=Math.ceil(H/S)+1;draw()}
+function ry(r,px){var u=px/W;return H*(r.y+r.a*Math.sin(u*6.283*r.f+t*r.s+r.p)+r.a*.45*Math.sin(u*6.283*r.f*2.3-t*r.s*1.4+r.p*1.7))}
+function draw(){if(!W||!NC)return;var i,j,k,c,ox=(W-(NC-1)*S)/2,oy=(H-(NR-1)*S)/2;
+ for(i=0;i<NB;i++)(B[i]||(B[i]=[])).length=0;
+ x.clearRect(0,0,W,H);
+ // soft glow under each ribbon: stacked wide strokes with a horizontal gradient
+ for(k=0;k<RB.length;k++){var r=RB[k],gr=x.createLinearGradient(0,0,W,0);
+  for(c=0;c<=4;c++){var q=pal(c/4*.75+r.o+t*.02);gr.addColorStop(c/4,'rgb('+(q[0]|0)+','+(q[1]|0)+','+(q[2]|0)+')')}
+  x.strokeStyle=gr;x.lineCap='round';
+  for(var L=0;L<3;L++){x.globalAlpha=[.035,.05,.07][L]*r.k;x.lineWidth=H*r.w*[3.2,1.9,.9][L];x.beginPath();
+   for(var px=-20;px<=W+20;px+=16){var py=ry(r,px);px<0?x.moveTo(px,py):x.lineTo(px,py)}x.stroke()}}
+ x.globalAlpha=1;
+ // halftone dots
+ for(i=0;i<NC;i++){var dx=ox+i*S;
+  for(k=0;k<RB.length;k++)YC[k]=ry(RB[k],dx);
+  for(j=0;j<NR;j++){var dy=oy+j*S,I=0,hk=0,best=0;
+   for(k=0;k<RB.length;k++){var d=(dy-YC[k])/(H*RB[k].w),e=Math.exp(-d*d)*RB[k].k;I+=e;if(e>best){best=e;hk=k}}
+   if(I>1)I=1;
+   var sh=.8+.2*Math.sin(dx*.012-t*1.8+hk*2);I*=sh;
+   var hi=Math.floor(((dx/W)*.75+RB[hk].o+t*.02)*24);hi=((hi%24)+24)%24;
+   var li=Math.min(7,Math.floor(I*8));B[hi*8+li].push(dx,dy)}}
+ for(var b=0;b<NB;b++){var Q=B[b];if(!Q.length)continue;var h=(b/8)|0,l=b%8,I2=(l+.5)/8,P=PC[h],m=I2*I2*(3-2*I2),
+   cr=63+(P[0]-63)*m,cg=170+(P[1]-170)*m,cb=80+(P[2]-80)*m,al=.2+.75*m,rad=.75+1.75*m;
+  x.fillStyle='rgba('+(cr|0)+','+(cg|0)+','+(cb|0)+','+al.toFixed(3)+')';x.beginPath();
+  for(var n=0;n<Q.length;n+=2){x.moveTo(Q[n]+rad,Q[n+1]);x.arc(Q[n],Q[n+1],rad,0,6.2832)}x.fill()}}
+function on(){return xp.style.visibility==='visible'}
+function loop(n){if(on()){if(!W)fit();var dt=Math.min(.05,(n-(last||n))/1000);t+=dt*.6;try{draw()}catch(e){}}last=n;requestAnimationFrame(loop)}
+fit();addEventListener('resize',fit);if(window.ResizeObserver)new ResizeObserver(fit).observe(cv);
+if(rm)return;requestAnimationFrame(loop)})();
 </script>
 </body>
 </html>
